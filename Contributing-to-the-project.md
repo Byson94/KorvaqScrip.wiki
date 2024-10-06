@@ -80,7 +80,7 @@ If you find a bug or have a feature request, please open an issue. When submitti
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [LICENSE NAME] License. Please see the LICENSE file for details on how your contributions will be used.
+By contributing, you agree that your contributions will be licensed under the Korvaq License. Please see the LICENSE file for details on how your contributions will be used.
 
 ## Acknowledgements
 
