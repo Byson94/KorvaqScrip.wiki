@@ -1,5 +1,3 @@
-# Contributing to KorvaqScrip
-
 Thank you for considering contributing to KorvaqScrip! Your contributions are what make this project great. This guide outlines the steps to help you get started with contributing effectively.
 
 ## Table of Contents
