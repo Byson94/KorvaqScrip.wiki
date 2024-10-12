@@ -3,4 +3,4 @@
 Welcome to KorvaqScrip! **KorvaqScrip** is a programming language designed to be simple to learn and easy to use due to its straightforward syntax. It allows users to write clear and concise code while supporting essential programming constructs and data types. "KorvaqScrip" uses the ".kq" file extension.
 
 ### Table of tutorials:
-1. [Beginners tutorial](https://github.com/Byson94/KorvaqScrip/wiki/Beginner-tutorial)
+1. [Beginners tutorial](https://github.com/Byson94/KorvaqScrip/blob/main/BeginnersTutorial.md)
